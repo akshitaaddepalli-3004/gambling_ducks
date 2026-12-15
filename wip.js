@@ -1138,7 +1138,7 @@ function startGame () {
         .filter((b) => Math.abs(b.pos.x - claw.pos.x) < 32)
         .sort((a, b) => a.pos.y - b.pos.y);
 
-      if (claw_tries > 1 && under.length > 0 && rand() < 0.5) {
+      if (claw_tries > 1 && under.length > 0 && rand() < 0.75) {
         grabbed = under[0];
         grabStartY = grabbed.pos.y;
       }
